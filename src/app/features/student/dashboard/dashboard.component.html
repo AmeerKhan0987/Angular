@@ -1,0 +1,14 @@
+    <mat-card>
+      <mat-card-title>Student Dashboard</mat-card-title>
+      <mat-card-content>
+        <p>Name: {{student.name}}</p>
+        <p>Class: {{student.classId}}-{{student.section}}</p>
+        <h4>Announcements</h4>
+        <mat-list>
+          <mat-list-item *ngFor="let a of announcements$ | async">
+            {{a.title}} - <small>{{a.date}}</small>
+          </mat-list-item>
+        </mat-list>
+      </mat-card-content>
+    </mat-card>
+ 

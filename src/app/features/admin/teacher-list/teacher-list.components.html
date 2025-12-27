@@ -1,0 +1,14 @@
+   <mat-card>
+      <mat-card-title>Teachers</mat-card-title>
+      <mat-card-content>
+        <table mat-table [dataSource]="teachers$ | async" class="w-100">
+          <ng-container matColumnDef="id"><th mat-header-cell *matHeaderCellDef>ID</th><td mat-cell *matCellDef="let t">{{t.id}}</td></ng-container>
+          <ng-container matColumnDef="name"><th mat-header-cell *matHeaderCellDef>Name</th><td mat-cell *matCellDef="let t">{{t.name}}</td></ng-container>
+          <ng-container matColumnDef="email"><th mat-header-cell *matHeaderCellDef>Email</th><td mat-cell *matCellDef="let t">{{t.email}}</td></ng-container>
+          <ng-container matColumnDef="subjects"><th mat-header-cell *matHeaderCellDef>Subjects</th><td mat-cell *matCellDef="let t">{{t.subjects.join(',')}}</td></ng-container>
+          <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+          <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
+        </table>
+      </mat-card-content>
+    </mat-card>
+ 

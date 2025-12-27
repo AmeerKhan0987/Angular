@@ -1,0 +1,14 @@
+        <mat-toolbar color="primary" *ngIf="auth.currentUser">
+          <span>{{ title }}</span>
+          <span class="spacer"></span>
+          <button mat-button (click)="logout()">Logout</button>
+        </mat-toolbar>
+        <router-outlet></router-outlet>        @if (auth.currentUser) {
+      <div class="app-toolbar" role="toolbar" style="display:flex;align-items:center;padding:0.5rem 1rem;background:var(--gray-400);color:var(--gray-900);border-radius:4px;">
+        <span>{{title}}</span>
+        <span class="spacer" style="flex:1 1 auto"></span>
+        <button (click)="logout()">Logout</button>
+      </div>
+    }
+    <router-outlet></router-outlet>
+ 

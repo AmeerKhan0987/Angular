@@ -1,0 +1,4 @@
+[
+{ "id": 1, "name": "Anita Desai", "email": "anita@demo.com", "subjects": ["Maths", "Science"], "classTeacherFor": 1 },
+{ "id": 2, "name": "Ramesh Patel", "email": "ramesh@demo.com", "subjects": ["English"], "classTeacherFor": 2 }
+]

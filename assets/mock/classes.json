@@ -1,0 +1,4 @@
+[
+{ "id": 1, "name": "10", "section": "A", "teacherId": 1, "strength": 2 },
+{ "id": 2, "name": "10", "section": "B", "teacherId": 2, "strength": 1 }
+]

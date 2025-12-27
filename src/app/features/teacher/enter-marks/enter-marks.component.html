@@ -1,0 +1,19 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <table mat-table [dataSource]="scores.controls" class="w-100">
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef>Name</th>
+      <td mat-cell *matCellDef="let r">{{ r.get('name')?.value }}</td>
+    </ng-container>
+    <ng-container matColumnDef="marks">
+      <th mat-header-cell *matHeaderCellDef>Marks</th>
+      <td mat-cell *matCellDef="let r">
+        <mat-form-field appearance="fill">
+          <input matInput type="number" formControlName="marks">
+        </mat-form-field>
+      </td>
+    </ng-container>
+    <tr mat-header-row *matHeaderRowDef="['name','marks']"></tr>
+    <tr mat-row *matRowDef="let row; columns: ['name','marks']"></tr>
+  </table>
+  <button mat-raised-button color="primary" type="submit" class="mt-2">Save Marks</button>
+</form>

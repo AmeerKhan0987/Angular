@@ -1,0 +1,12 @@
+[
+{
+"exam": "UT1",
+"classId": 1,
+"subject": "Maths",
+"teacherId": 1,
+"scores": [
+{ "studentId": 1, "marks": 95 },
+{ "studentId": 2, "marks": 88 }
+]
+}
+]

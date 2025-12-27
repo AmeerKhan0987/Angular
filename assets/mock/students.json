@@ -1,0 +1,4 @@
+[
+{ "id": 1, "name": "Aisha Sharma", "email": "aisha@demo.com", "classId": 1, "section": "A", "parentPhone": "9876543210", "dob": "2010-05-12", "gender": "F" },
+{ "id": 2, "name": "Ravi Kumar", "email": "ravi@demo.com", "classId": 1, "section": "A", "parentPhone": "9876543211", "dob": "2010-08-21", "gender": "M" }
+]
